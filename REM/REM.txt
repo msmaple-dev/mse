@@ -6,13 +6,13 @@
 			"type": "Creature — Human ",
 			"collector_number": "1",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW01_front.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW01_front.png"
 			},
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW01_back.png"
+					"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW01_back.png"
 				}
 			}
 		},
@@ -23,7 +23,7 @@
 			"type": "Creature — Elf Nomad ",
 			"collector_number": "2",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW02.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW02.png"
 			}
 		},
 		{
@@ -33,7 +33,7 @@
 			"type": "Creature — Dog ",
 			"collector_number": "3",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW03.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW03.png"
 			}
 		},
 		{
@@ -43,7 +43,7 @@
 			"type": "Creature — ??? ",
 			"collector_number": "4",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW04.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW04.png"
 			}
 		},
 		{
@@ -53,7 +53,7 @@
 			"type": "Enchantment Creature — Halfling ",
 			"collector_number": "5",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW05.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW05.png"
 			}
 		},
 		{
@@ -63,7 +63,7 @@
 			"type": "Creature — Human ",
 			"collector_number": "6",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW06.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW06.png"
 			}
 		},
 		{
@@ -73,14 +73,24 @@
 			"type": "Creature — Human Knight ",
 			"collector_number": "7",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW07_front.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW07_front.png"
 			},
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW07_back.png"
+					"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW07_back.png"
 				}
+			}
+		},
+		{
+			"name": "CW99",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Enchantment Creature — Illusion Bear ",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW99.png"
 			}
 		},
 		{
@@ -90,7 +100,7 @@
 			"type": "Creature — Elf Scout ",
 			"collector_number": "9",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW09.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW09.png"
 			}
 		},
 		{
@@ -100,7 +110,7 @@
 			"type": "Enchantment Creature — Illusion ",
 			"collector_number": "11",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW11.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW11.png"
 			}
 		},
 		{
@@ -110,7 +120,7 @@
 			"type": "Creature — Angel ",
 			"collector_number": "10",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW10.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW10.png"
 			}
 		},
 		{
@@ -120,7 +130,7 @@
 			"type": "Instant",
 			"collector_number": "12",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW12.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW12.png"
 			}
 		},
 		{
@@ -130,7 +140,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "13",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW13.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW13.png"
 			}
 		},
 		{
@@ -140,7 +150,7 @@
 			"type": "Instant",
 			"collector_number": "14",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW14.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW14.png"
 			}
 		},
 		{
@@ -150,7 +160,7 @@
 			"type": "Sorcery",
 			"collector_number": "15",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW15.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW15.png"
 			}
 		},
 		{
@@ -160,7 +170,7 @@
 			"type": "Enchantment Creature — Nightmare ",
 			"collector_number": "18",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU01.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU01.png"
 			}
 		},
 		{
@@ -170,7 +180,7 @@
 			"type": "Creature — Human ",
 			"collector_number": "19",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU02.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU02.png"
 			}
 		},
 		{
@@ -180,7 +190,7 @@
 			"type": "Enchantment Creature — Nightmare ",
 			"collector_number": "20",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU03.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU03.png"
 			}
 		},
 		{
@@ -190,7 +200,7 @@
 			"type": "Creature — Elf Scout ",
 			"collector_number": "21",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU04.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU04.png"
 			}
 		},
 		{
@@ -200,13 +210,13 @@
 			"type": "Enchantment Creature — Nightmare ",
 			"collector_number": "22",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU05_front.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU05_front.png"
 			},
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU05_back.png"
+					"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU05_back.png"
 				}
 			}
 		},
@@ -217,7 +227,7 @@
 			"type": "Creature",
 			"collector_number": "23",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU06.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU06.png"
 			}
 		},
 		{
@@ -227,7 +237,7 @@
 			"type": "Creature — Human ",
 			"collector_number": "24",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU07.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU07.png"
 			}
 		},
 		{
@@ -237,7 +247,7 @@
 			"type": "Enchantment Creature — Dragon ",
 			"collector_number": "25",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU08.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU08.png"
 			}
 		},
 		{
@@ -247,7 +257,7 @@
 			"type": "Instant",
 			"collector_number": "26",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU09.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU09.png"
 			}
 		},
 		{
@@ -257,7 +267,7 @@
 			"type": "Instant",
 			"collector_number": "27",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU10.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU10.png"
 			}
 		},
 		{
@@ -267,7 +277,7 @@
 			"type": "Enchantment",
 			"collector_number": "28",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU11.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU11.png"
 			}
 		},
 		{
@@ -277,7 +287,7 @@
 			"type": "Sorcery",
 			"collector_number": "29",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU12.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU12.png"
 			}
 		},
 		{
@@ -287,7 +297,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "30",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU13.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU13.png"
 			}
 		},
 		{
@@ -297,7 +307,7 @@
 			"type": "Instant",
 			"collector_number": "31",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU14.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU14.png"
 			}
 		},
 		{
@@ -307,7 +317,7 @@
 			"type": "Sorcery",
 			"collector_number": "32",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CU15.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CU15.png"
 			}
 		},
 		{
@@ -317,7 +327,7 @@
 			"type": "Enchantment Creature — Nightmare ",
 			"collector_number": "34",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB01.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB01.png"
 			}
 		},
 		{
@@ -327,7 +337,7 @@
 			"type": "Enchantment Creature — Nightmare ",
 			"collector_number": "35",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB02.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB02.png"
 			}
 		},
 		{
@@ -337,7 +347,7 @@
 			"type": "Creature",
 			"collector_number": "37",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB04.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB04.png"
 			}
 		},
 		{
@@ -347,7 +357,7 @@
 			"type": "Creature — Vampire ",
 			"collector_number": "36",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB03.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB03.png"
 			}
 		},
 		{
@@ -357,7 +367,7 @@
 			"type": "Enchantment Creature — Nightmare ",
 			"collector_number": "38",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB05.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB05.png"
 			}
 		},
 		{
@@ -367,7 +377,7 @@
 			"type": "Creature — Human ",
 			"collector_number": "39",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB06.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB06.png"
 			}
 		},
 		{
@@ -377,7 +387,7 @@
 			"type": "Enchantment Creature — Nightmare ",
 			"collector_number": "40",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB07.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB07.png"
 			}
 		},
 		{
@@ -387,7 +397,7 @@
 			"type": "Creature — Human ",
 			"collector_number": "41",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB08.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB08.png"
 			}
 		},
 		{
@@ -397,7 +407,7 @@
 			"type": "Enchantment Creature — Nightmare ",
 			"collector_number": "42",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB09.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB09.png"
 			}
 		},
 		{
@@ -407,7 +417,7 @@
 			"type": "Instant",
 			"collector_number": "43",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB10.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB10.png"
 			}
 		},
 		{
@@ -417,7 +427,7 @@
 			"type": "Instant",
 			"collector_number": "44",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB11.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB11.png"
 			}
 		},
 		{
@@ -427,7 +437,7 @@
 			"type": "Instant",
 			"collector_number": "45",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB12.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB12.png"
 			}
 		},
 		{
@@ -437,7 +447,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "46",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB13.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB13.png"
 			}
 		},
 		{
@@ -447,7 +457,7 @@
 			"type": "Sorcery",
 			"collector_number": "47",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB14.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB14.png"
 			}
 		},
 		{
@@ -457,7 +467,7 @@
 			"type": "Sorcery",
 			"collector_number": "48",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CB15.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CB15.png"
 			}
 		},
 		{
@@ -467,7 +477,7 @@
 			"type": "Enchantment Creature — ??? ",
 			"collector_number": "49",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR01.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR01.png"
 			}
 		},
 		{
@@ -477,7 +487,7 @@
 			"type": "Creature — ??? ",
 			"collector_number": "50",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR02.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR02.png"
 			}
 		},
 		{
@@ -487,7 +497,7 @@
 			"type": "Creature — Human ",
 			"collector_number": "51",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR03.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR03.png"
 			}
 		},
 		{
@@ -497,7 +507,7 @@
 			"type": "Creature — Human Nomad ",
 			"collector_number": "52",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR04.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR04.png"
 			}
 		},
 		{
@@ -507,7 +517,7 @@
 			"type": "Creature — Lizard Elemental ",
 			"collector_number": "53",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR05.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR05.png"
 			}
 		},
 		{
@@ -517,7 +527,7 @@
 			"type": "Creature — Human ",
 			"collector_number": "54",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR06.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR06.png"
 			}
 		},
 		{
@@ -527,7 +537,7 @@
 			"type": "Creature — Orc ",
 			"collector_number": "55",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR07.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR07.png"
 			}
 		},
 		{
@@ -537,7 +547,7 @@
 			"type": "Enchantment Creature — Beast ",
 			"collector_number": "56",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR08.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR08.png"
 			}
 		},
 		{
@@ -547,7 +557,7 @@
 			"type": "Enchantment Creature — Elemental ",
 			"collector_number": "57",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR09.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR09.png"
 			}
 		},
 		{
@@ -557,7 +567,7 @@
 			"type": "Instant",
 			"collector_number": "58",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR10.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR10.png"
 			}
 		},
 		{
@@ -567,7 +577,7 @@
 			"type": "Instant",
 			"collector_number": "59",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR11.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR11.png"
 			}
 		},
 		{
@@ -577,7 +587,7 @@
 			"type": "Enchantment",
 			"collector_number": "60",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR12.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR12.png"
 			}
 		},
 		{
@@ -587,7 +597,7 @@
 			"type": "Sorcery",
 			"collector_number": "61",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR13.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR13.png"
 			}
 		},
 		{
@@ -597,7 +607,7 @@
 			"type": "Instant",
 			"collector_number": "62",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR14.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR14.png"
 			}
 		},
 		{
@@ -607,7 +617,7 @@
 			"type": "Instant",
 			"collector_number": "63",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CR15.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CR15.png"
 			}
 		},
 		{
@@ -617,13 +627,13 @@
 			"type": "Creature — ??? ",
 			"collector_number": "64",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG01_front.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG01_front.png"
 			},
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG01_back.png"
+					"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG01_back.png"
 				}
 			}
 		},
@@ -634,7 +644,7 @@
 			"type": "Enchantment Creature — ??? ",
 			"collector_number": "66",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG03.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG03.png"
 			}
 		},
 		{
@@ -644,7 +654,7 @@
 			"type": "Creature — Lizard ",
 			"collector_number": "65",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG02.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG02.png"
 			}
 		},
 		{
@@ -654,7 +664,7 @@
 			"type": "Creature — ??? ",
 			"collector_number": "67",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG04.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG04.png"
 			}
 		},
 		{
@@ -664,7 +674,7 @@
 			"type": "Creature — Elf ",
 			"collector_number": "68",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG05.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG05.png"
 			}
 		},
 		{
@@ -674,13 +684,13 @@
 			"type": "Creature",
 			"collector_number": "69",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG06_front.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG06_front.png"
 			},
 			"back": {
 				"name": "",
 				"type": "",
 				"image_uris": {
-					"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG06_back.png"
+					"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG06_back.png"
 				}
 			}
 		},
@@ -691,7 +701,7 @@
 			"type": "Creature",
 			"collector_number": "70",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG07.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG07.png"
 			}
 		},
 		{
@@ -701,7 +711,7 @@
 			"type": "Enchantment Creature — Illusion ",
 			"collector_number": "71",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG08.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG08.png"
 			}
 		},
 		{
@@ -711,7 +721,7 @@
 			"type": "Enchantment Creature — Avatar ",
 			"collector_number": "72",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG09.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG09.png"
 			}
 		},
 		{
@@ -721,7 +731,7 @@
 			"type": "Creature — Giant ",
 			"collector_number": "73",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG10.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG10.png"
 			}
 		},
 		{
@@ -731,7 +741,7 @@
 			"type": "Instant",
 			"collector_number": "74",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG11.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG11.png"
 			}
 		},
 		{
@@ -741,7 +751,7 @@
 			"type": "Sorcery",
 			"collector_number": "75",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG12.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG12.png"
 			}
 		},
 		{
@@ -751,7 +761,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "76",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG13.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG13.png"
 			}
 		},
 		{
@@ -761,7 +771,7 @@
 			"type": "Enchantment — Aura ",
 			"collector_number": "77",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG14.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG14.png"
 			}
 		},
 		{
@@ -771,7 +781,7 @@
 			"type": "Instant",
 			"collector_number": "78",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CG15.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CG15.png"
 			}
 		},
 		{
@@ -781,7 +791,7 @@
 			"type": "Artifact Creature",
 			"collector_number": "80",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CA01.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CA01.png"
 			}
 		},
 		{
@@ -791,7 +801,7 @@
 			"type": "Artifact Creature",
 			"collector_number": "81",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CA02.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CA02.png"
 			}
 		},
 		{
@@ -801,7 +811,7 @@
 			"type": "Artifact",
 			"collector_number": "83",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CA04.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CA04.png"
 			}
 		},
 		{
@@ -811,7 +821,7 @@
 			"type": "Artifact Creature",
 			"collector_number": "82",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CA03.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CA03.png"
 			}
 		},
 		{
@@ -821,7 +831,7 @@
 			"type": "Enchantment Artifact — Shard ",
 			"collector_number": "84",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CA05.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CA05.png"
 			}
 		},
 		{
@@ -831,7 +841,27 @@
 			"type": "Artifact Creature — Sheep Construct  ",
 			"collector_number": "85",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CA06.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CA06.png"
+			}
+		},
+		{
+			"name": "CW99",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment Creature — Illusion ",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW99.png"
+			}
+		},
+		{
+			"name": "UU99",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Human Monk ",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/UU99.png"
 			}
 		},
 		{
@@ -841,7 +871,57 @@
 			"type": "Enchantment Creature — Illusion ",
 			"collector_number": "8",
 			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/CW08.png"
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW08.png"
+			}
+		},
+		{
+			"name": "",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Creature",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/.png"
+			}
+		},
+		{
+			"name": "Shard",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment — Shard ",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/Shard.png"
+			}
+		},
+		{
+			"name": "Nightmare",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Creature — Nightmare ",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/Nightmare.png"
+			}
+		},
+		{
+			"name": "Illusion",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Enchantment Creature — Illusion ",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/Illusion.png"
+			}
+		},
+		{
+			"name": "Elemental",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Creature — Elemental ",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/Elemental.png"
 			}
 		},
 		]
@@ -927,4 +1007,7 @@
 		30 CA05
 		30 CA06
 		30 CW08
+		30 Shard
+		30 Nightmare
+		30 Elemental
 		
