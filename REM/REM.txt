@@ -84,16 +84,6 @@
 			}
 		},
 		{
-			"name": "CW99",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{W}",
-			"type": "Enchantment Creature — Illusion Bear ",
-			"collector_number": "16",
-			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW99.png"
-			}
-		},
-		{
 			"name": "CW09",
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
@@ -845,26 +835,6 @@
 			}
 		},
 		{
-			"name": "CW99",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{W}",
-			"type": "Enchantment Creature — Illusion ",
-			"collector_number": "17",
-			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW99.png"
-			}
-		},
-		{
-			"name": "UU99",
-			"rarity": "uncommon",
-			"mana_cost": "{3}{U}",
-			"type": "Creature — Human Monk ",
-			"collector_number": "33",
-			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/UU99.png"
-			}
-		},
-		{
 			"name": "CW08",
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
@@ -872,56 +842,6 @@
 			"collector_number": "8",
 			"image_uris": {
 				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/CW08.png"
-			}
-		},
-		{
-			"name": "",
-			"rarity": "uncommon",
-			"mana_cost": "{1}{U}{R}",
-			"type": "Creature",
-			"collector_number": "79",
-			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/.png"
-			}
-		},
-		{
-			"name": "Shard",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Enchantment — Shard ",
-			"collector_number": "1",
-			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/Shard.png"
-			}
-		},
-		{
-			"name": "Nightmare",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Enchantment Creature — Nightmare ",
-			"collector_number": "3",
-			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/Nightmare.png"
-			}
-		},
-		{
-			"name": "Illusion",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Token Enchantment Creature — Illusion ",
-			"collector_number": "2",
-			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/Illusion.png"
-			}
-		},
-		{
-			"name": "Elemental",
-			"rarity": "common",
-			"mana_cost": "",
-			"type": "Enchantment Creature — Elemental ",
-			"collector_number": "4",
-			"image_uris": {
-				"en": "https://raw.githubusercontent.com/msmaple-dev/mse/main/REM/REM-files/Elemental.png"
 			}
 		},
 		]
@@ -1007,7 +927,4 @@
 		30 CA05
 		30 CA06
 		30 CW08
-		30 Shard
-		30 Nightmare
-		30 Elemental
 		
